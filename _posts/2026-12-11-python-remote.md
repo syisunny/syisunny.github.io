@@ -8,7 +8,7 @@ tags:
   - Remote Development
   - Linux
   - SSH
-date: 2026-12-12 22:00:00 -0000
+date: 2026-12-11 02:00:00 -0000
 categories: python
 ---
 
