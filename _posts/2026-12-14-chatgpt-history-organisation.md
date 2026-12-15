@@ -1,5 +1,6 @@
 ---
 title: "How to Organize Your ChatGPT History and Build a Personal Knowledge Base"
+author: "mersea"
 description: "A practical system for organizing ChatGPT conversations with Projects, search, naming conventions, summaries, and Markdown."
 ---
 
