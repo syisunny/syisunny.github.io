@@ -1,4 +1,7 @@
-# iShares MSCI World: The Power of Long-Term Investing
+---
+title: "iShares MSCI World: The Power of Long-Term Investing"
+author: "mersea"
+---
 
 Over the past year, I have gradually invested in the **iShares MSCI World ETF**. One thing that has caught my attention is how steadily it has performed, even amid considerable uncertainty and volatility in the global technology sector.
 
