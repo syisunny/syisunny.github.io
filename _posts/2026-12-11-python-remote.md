@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Remote Python Development with VS Code: Develop Locally, Execute Remotely on Linux"
+author: "mersea"
 subtitle: "A practical guide to using VS Code Remote - SSH to develop, run, and debug Python applications on a remote Linux server."
 tags:
   - Python
