@@ -2,6 +2,7 @@
 layout: post
 title: "From ChatGPT User to AI-Powered Professional: How to Use ChatGPT Effectively"
 date: 2026-12-14
+author: "mersea"
 categories: [AI, Productivity, Engineering]
 tags: [ChatGPT, Prompt Engineering, AI Agents, Software Engineering, Cybersecurity]
 ---
