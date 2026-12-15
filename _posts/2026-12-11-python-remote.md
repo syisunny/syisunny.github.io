@@ -12,8 +12,6 @@ date: 2026-12-11 02:00:00 -0000
 categories: python
 ---
 
-# Remote Python Development with VS Code: Develop Locally, Execute Remotely on Linux
-
 ## Introduction
 
 Developing Python applications on a remote Linux server while using a local Windows workstation is a common scenario, especially in enterprise environments.
