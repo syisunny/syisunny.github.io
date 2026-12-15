@@ -3,8 +3,6 @@ title: "How to Organize Your ChatGPT History and Build a Personal Knowledge Base
 description: "A practical system for organizing ChatGPT conversations with Projects, search, naming conventions, summaries, and Markdown."
 ---
 
-# How to Organize Your ChatGPT History and Build a Personal Knowledge Base
-
 ChatGPT conversations are easy to start, but increasingly difficult to manage over time. As the number of conversations grows, finding an earlier answer, decision, or useful explanation can become frustrating. Long conversations create another problem: even when you find the right chat, locating a specific detail inside it can take time.
 
 The underlying issue is that conversations are naturally chronological, while people tend to organize knowledge by topic, project, and objective.
